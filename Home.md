@@ -54,7 +54,7 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * Crear un nuevo juego.
 (Servidor) // Alta importancia // cada cinco minutos
 
-<img src="https://drive.google.com/file/d/1Ct3ZGvIiSBMW74fQ5bCYqucoQHT2QzKf/view?usp=sharing">
+![](https://i.imgur.com/ErQfoax.png)
 
 ## Bitácora
 * 7/9/2018: _Pruebas con sockets, creacion de una clase Server y una clase Cliente para verificar la recepcion de datos por parte del server._
