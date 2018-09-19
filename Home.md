@@ -54,4 +54,4 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * Crear un nuevo juego.
 (Servidor) // Alta importancia // cada cinco minutos
 
-![](https://drive.google.com/file/d/1Ct3ZGvIiSBMW74fQ5bCYqucoQHT2QzKf/view?usp=sharing)
+https://drive.google.com/file/d/1Ct3ZGvIiSBMW74fQ5bCYqucoQHT2QzKf/view?usp=sharing
