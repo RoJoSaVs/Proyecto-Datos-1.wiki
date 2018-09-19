@@ -24,35 +24,32 @@
 ### Ingresar jugadores en cola.
 * Creación de una lista de jugadores.
 * Creación de un método que inserte y saque utilizando cola.
-Enviar petición de juego.
-Creación de interfaz para petición de juego
-Implementación del patrón de diseño 
-Indicar a los clientes cuando el juego finaliza.
-Creación de atributo booleano 
-Crear un nuevo juego.
-Creación de patrón de diseño Singleton
-Breve descripción del problema:
-Se desea crear un juego a partir de unir puntos y con esto crear figuras geométricas, cada figura geométrica tiene diferente valor, según la cantidad de segmentos así será la puntuación asignada para cada una de las figuras construidas, este juego debe ser desarrollado en un servidor el cual se encargará de mantener actualizado el estado del juego en los dispositivos que se estarán utilizando para poder jugar.
+### Enviar petición de juego.
+* Creación de interfaz para petición de juego
+* Implementación del patrón de diseño 
+### Indicar a los clientes cuando el juego finaliza.
+* Creación de atributo booleano .
+### Crear un nuevo juego.
+* Creación de patrón de diseño Singleton.
 
+## Breve descripción del problema:
+_Se desea crear un juego a partir de unir puntos y con esto crear figuras geométricas, cada figura geométrica tiene diferente valor, según la cantidad de segmentos así será la puntuación asignada para cada una de las figuras construidas, este juego debe ser desarrollado en un servidor el cual se encargará de mantener actualizado el estado del juego en los dispositivos que se estarán utilizando para poder jugar._
 
-
-
-
-Hacer pull cada n segundos el estado del servidor.
+* Hacer pull cada n segundos el estado del servidor.
 (Cliente) // Alta importancia // cada n segundos
-Mostrar en pantalla el estado del juego cargado desde el servidor.
+* Mostrar en pantalla el estado del juego cargado desde el servidor.
 (Cliente) // Alta importancia // cada n segundos
-Interactuar con la malla de puntos.
+* Interactuar con la malla de puntos.
 (Cliente) // Alta importancia // cada n segundos
-Enviar cambios hechos al servidor 
+* Enviar cambios hechos al servidor 
 (Cliente) // Alta importancia // cada n segundos
-Efectuar cambios recibidos en el servidor.
+* Efectuar cambios recibidos en el servidor.
 (Servidor) // Alta importancia // cada n segundos
-Ingresar jugadores en cola.
+* Ingresar jugadores en cola.
 (Servidor) // Media importancia // cada cinco minutos
-Enviar petición de juego.
+* Enviar petición de juego.
 (Cliente) // Media importancia // cada cinco minutos
-Indicar a los clientes cuando el juego finaliza.
+* Indicar a los clientes cuando el juego finaliza.
 (Servidor) // Media importancia // cada cinco minutos
-Crear un nuevo juego.
+* Crear un nuevo juego.
 (Servidor) // Alta importancia // cada cinco minutos
