@@ -55,3 +55,21 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 (Servidor) // Alta importancia // cada cinco minutos
 
 ![](D:\Users\Andrey\Desktop\TEC\II Semestre\Datos I\Modelo de Planeamiento P1.png)
+
+## Bitácora
+* 7/9/2018: _Pruebas con sockets, creacion de una clase Server y una clase Cliente para verificar la recepcion de datos por parte del server._
+* 8/9/2018: _ _
+* 9/9/2018: _ _	
+* 10/9/2018: _ _	
+* 11/9/2018: _Inicio del modelado, creacion de un diagrama de secuencia con features clasificados por relevancia y etiquetados segun quien lo realiza. Ademas de la frecuencua de uso. Establecimiento del Minimal system span._
+* 12/9/2018: _A partir del diagrama de secuencia se inicia la division de los features en tareas y se empieza a realizar el diagrama de clases, con sus atributos y metodos identificados._
+* 13/9/2018: _ _	
+* 14/9/2018: _ _	
+* 15/9/2018: _Implementacion de las clases LinkedList y Node para la creacion de la matriz. Inicio de la creacion de la clase Punto._
+* 16/9/2018: _Desarrollo de la clase Punto y se inicia la clase Figuras con el fin de reconocer figuras, sus areas y demás características._
+* 17/9/2018: _Creacion de la clase Constructor con el fin de crear las filas y columnas de la matriz a partir de la clase LinkedList y a partir de un tamaño cualquiera._
+* 18/9/2018: _Creacion de LinkedList vecinos en clase Punto para establecer mas facil las relaciones de un punto. Establecimiento de metodo Matriz que crea listas de listas._
+* 19/9/2018: _ _
+* 20/9/2018: _ _
+* 21/9/2018: _ _
+
