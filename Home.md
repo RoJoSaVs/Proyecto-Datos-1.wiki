@@ -54,7 +54,11 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * Crear un nuevo juego.
 (Servidor) // Alta importancia // cada cinco minutos
 
+## Modelo de planeamiento y minimal system span
 ![](https://i.imgur.com/ErQfoax.png)
+
+## Diagrama de clases
+![](https://i.imgur.com/m9vrCd0.png)
 
 ## Bitácora
 * 6/9/2018: _Implementación de un chat de prueba con el fin de empezar a trabajar con sockets._
