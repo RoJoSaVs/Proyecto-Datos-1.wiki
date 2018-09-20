@@ -61,10 +61,10 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 ![](https://i.imgur.com/m9vrCd0.png)
 
 ## Bitácora
+* 4/9/2018: _Creación de las clases Node y LinkedList para manejo inicial de datos._
 * 6/9/2018: _Implementación de un chat de prueba con el fin de empezar a trabajar con sockets._
 * 7/9/2018: _Pruebas con sockets, creacion de una clase Server y una clase Cliente para verificar la recepcion de datos por parte del server._
 * 8/9/2018: _Revisión de tutoriales para decidir cual código tomar como base para la creación del servidor que se utilizaré en el juego._
-* 9/9/2018: _ _	
 * 10/9/2018: _Análisis de requerimientos que tendrá el servidor para poder crear el juego. Se realizaron pruebas a cada uno de los códigos creados para decidir cual es el que más conviene para la realización de el juego._	
 * 11/9/2018: _Inicio del modelado, creacion de un diagrama de secuencia con features clasificados por relevancia y etiquetados segun quien lo realiza. Ademas de la frecuencua de uso. Establecimiento del Minimal system span._
 * 12/9/2018: _A partir del diagrama de secuencia se inicia la division de los features en tareas y se empieza a realizar el diagrama de clases, con sus atributos y metodos identificados. Investigación sobre la biblioteca JACKSON para el envio de datos entre el servidor y el cliente._
@@ -74,7 +74,7 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * 16/9/2018: _Desarrollo de la clase Punto y se inicia la clase Figuras con el fin de reconocer figuras, sus areas y demás características._
 * 17/9/2018: _Creacion de la clase Constructor con el fin de crear las filas y columnas de la matriz a partir de la clase LinkedList y a partir de un tamaño cualquiera._
 * 18/9/2018: _Creacion de LinkedList vecinos en clase Punto para establecer mas facil las relaciones de un punto. Establecimiento de metodo Matriz que crea listas de listas. Investigación acerca de JSON en la transmisión del estado del juego que se corre en el servidor._
-* 19/9/2018: _Implementación de la lógica de matriz para la graficación de la malla de puntos en la interfáz._
+* 19/9/2018: _Implementación de la lógica de matriz para la graficación de la malla de puntos en la interfáz. Modificación de la clase Punto, se redefine como una subclase de Nodo. Leves modificaciones al método Matriz a partir de la redefinición de la clase Punto. Creación de método recorrer en la clase LinkedList para obtener determinado dato._
 * 20/9/2018: _ _
 * 21/9/2018: _ _
 
