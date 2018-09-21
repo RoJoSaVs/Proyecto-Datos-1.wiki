@@ -76,5 +76,5 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * 18/9/2018: _Creacion de LinkedList vecinos en clase Punto para establecer mas facil las relaciones de un punto. Establecimiento de metodo Matriz que crea listas de listas. Investigación acerca de JSON en la transmisión del estado del juego que se corre en el servidor._
 * 19/9/2018: _Implementación de la lógica de matriz para la graficación de la malla de puntos en la interfáz. Modificación de la clase Punto, se redefine como una subclase de Nodo. Leves modificaciones al método Matriz a partir de la redefinición de la clase Punto. Creación de método recorrer en la clase LinkedList para obtener determinado dato._
 * 20/9/2018: _Creación del método getVecinos para obtener la lista vecinos. Inicio del desarrollo del método recursivo recorrerFig para identificar cuando se completa una figura. Investigación del mapeo y eventos al presionar un punto para crear lineas._
-* 21/9/2018: _ _
+* 21/9/2018: _Finalización del método recursivo recorrerFig, ademas de la modificación de ciertos métodos y atributos en las clases Punto y LinkedList para facilitar el desarrollo del método recursivo._
 
