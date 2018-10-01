@@ -57,8 +57,14 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 ## Modelo de planeamiento y minimal system span
 ![](https://i.imgur.com/ErQfoax.png)
 
-## Diagrama de clases
+## Diagrama de clases inicial
 ![](https://i.imgur.com/m9vrCd0.png)
+
+## Diagrama de clases inicial
+![](https://i.imgur.com/0u2Kxzi.jpg)
+
+## Diagrama de componentes
+![](https://i.imgur.com/YB6zSN0.jpg)
 
 ## Bitácora
 * 4/9/2018: _Creación de las clases Node y LinkedList para manejo inicial de datos._
