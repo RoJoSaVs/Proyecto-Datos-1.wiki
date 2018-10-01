@@ -77,4 +77,6 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 * 19/9/2018: _Implementación de la lógica de matriz para la graficación de la malla de puntos en la interfáz. Modificación de la clase Punto, se redefine como una subclase de Nodo. Leves modificaciones al método Matriz a partir de la redefinición de la clase Punto. Creación de método recorrer en la clase LinkedList para obtener determinado dato._
 * 20/9/2018: _Creación del método getVecinos para obtener la lista vecinos. Inicio del desarrollo del método recursivo recorrerFig para identificar cuando se completa una figura. Investigación del mapeo y eventos al presionar un punto para crear lineas._
 * 21/9/2018: _Finalización del método recursivo recorrerFig, ademas de la modificación de ciertos métodos y atributos en las clases Punto y LinkedList para facilitar el desarrollo del método recursivo._
-
+* 24/9/2018: _Se implementa la clase MouseListener para la detección de clicks en los puntos, además se establece el posicionamiento de puntos de colores sobre los puntos negros cuando se seleccionan._
+* 25/9/2018: _Se crea una atributo de tipo booleano "b_temp" en la interfáz gráfica que permite analizar si el punto se encuentra seleccionado o no, con esto se logran seleccionar y deseleccionar los puntos. Además se crearon métodos "setEstado()", "getEstado()" y un atributo "estado" to inicial y el final, guardando las coordenadas del inicial en una lista "coords_tmp"._
+* 30/9/2018: _._
