@@ -60,7 +60,7 @@ _Se desea crear un juego a partir de unir puntos y con esto crear figuras geomé
 ## Diagrama de clases inicial
 ![](https://i.imgur.com/m9vrCd0.png)
 
-## Diagrama de clases inicial
+## Diagrama de clases final
 ![](https://i.imgur.com/0u2Kxzi.jpg)
 
 ## Diagrama de componentes
